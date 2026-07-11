@@ -1,0 +1,205 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f8f8;
+color:#333;
+}
+
+header{
+background:white;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+nav{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+}
+
+.logo{
+color:#003366;
+font-size:30px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#d89b00;
+}
+
+.hero{
+max-width:1200px;
+margin:60px auto;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:50px;
+padding:20px;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h4{
+color:#d89b00;
+margin-bottom:15px;
+}
+
+.hero-text h1{
+font-size:60px;
+line-height:1.2;
+margin-bottom:20px;
+color:#003366;
+}
+
+.hero-text p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+background:#003366;
+color:white;
+padding:15px 35px;
+border-radius:50px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+background:#d89b00;
+}
+
+.hero-image{
+flex:1;
+}
+
+.hero-image img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.about{
+max-width:900px;
+margin:70px auto;
+text-align:center;
+padding:20px;
+}
+
+.about h2{
+font-size:38px;
+margin-bottom:20px;
+color:#003366;
+}
+
+.about p{
+line-height:2;
+font-size:18px;
+}
+
+.gallery-title{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+color:#003366;
+}
+
+.gallery{
+max-width:1200px;
+margin:auto;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:20px;
+}
+
+.gallery img{
+width:350px;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.gallery img:hover{
+transform:translateY(-10px) scale(1.04);
+}
+
+footer{
+background:#003366;
+color:white;
+text-align:center;
+padding:50px 20px;
+margin-top:70px;
+}
+
+footer h2{
+margin-bottom:20px;
+}
+
+footer p{
+margin:10px 0;
+}
+
+.copy{
+margin-top:30px;
+opacity:.8;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:42px;
+}
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.gallery img{
+width:100%;
+max-width:400px;
+}
+
+}
